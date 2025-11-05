@@ -1,0 +1,25 @@
+Hospital Scheduling Simulation - Round Robin
+Number of Doctors: 4
+Number of Patients: 12
+
+OVERALL METRICS:
+Average Waiting Time: 2277.25 ms
+Average Turnaround Time: 157.50 ms
+Average Response Time: 12.33 ms
+Total Context Switches: 40
+Cpu Utilization: 86.85%
+
+PATIENT METRICS:
+Patient ID	Waiting Time	Turnaround Time	Response Time
+P1	486.00 ms	37.00 ms	0.00 ms
+P7	1875.00 ms	129.00 ms	0.00 ms
+P4	1746.00 ms	127.00 ms	0.00 ms
+P8	1609.00 ms	100.00 ms	29.00 ms
+P6	1863.00 ms	123.00 ms	0.00 ms
+P2	2941.00 ms	209.00 ms	0.00 ms
+P3	3052.00 ms	217.00 ms	0.00 ms
+P12	1279.00 ms	88.00 ms	27.00 ms
+P5	3586.00 ms	240.00 ms	0.00 ms
+P10	2438.00 ms	177.00 ms	35.00 ms
+P9	3464.00 ms	233.00 ms	26.00 ms
+P11	2988.00 ms	210.00 ms	31.00 ms

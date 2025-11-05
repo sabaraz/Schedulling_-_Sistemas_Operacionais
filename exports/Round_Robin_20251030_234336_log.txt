@@ -1,0 +1,101 @@
+[t=0ms] Patient P1 arrived (burst=36ms, priority=1)
+[t=0ms] Doctor 1 starts treating P1 (remaining=36ms)
+[t=15ms] Patient P2 arrived (burst=145ms, priority=5)
+[t=15ms] Doctor 2 starts treating P2 (remaining=145ms)
+[t=30ms] Patient P3 arrived (burst=130ms, priority=1)
+[t=30ms] Quantum reached for P1, context switch -> Doctor 1 releases patient
+[t=30ms] Doctor 3 starts treating P3 (remaining=130ms)
+[t=30ms] Doctor 4 starts treating P1 (remaining=6ms)
+[t=36ms] Patient P7 arrived (burst=89ms, priority=5)
+[t=36ms] Doctor 1 starts treating P7 (remaining=89ms)
+[t=37ms] Doctor 4 completes treatment of P1
+[t=45ms] Patient P4 arrived (burst=75ms, priority=5)
+[t=45ms] Quantum reached for P2, context switch -> Doctor 2 releases patient
+[t=45ms] Doctor 4 starts treating P4 (remaining=75ms)
+[t=45ms] Doctor 2 starts treating P2 (remaining=115ms)
+[t=60ms] Patient P5 arrived (burst=149ms, priority=2)
+[t=60ms] Quantum reached for P3, context switch -> Doctor 3 releases patient
+[t=60ms] Doctor 3 starts treating P5 (remaining=149ms)
+[t=66ms] Quantum reached for P7, context switch -> Doctor 1 releases patient
+[t=66ms] Doctor 1 starts treating P3 (remaining=100ms)
+[t=75ms] Patient P6 arrived (burst=62ms, priority=1)
+[t=75ms] Quantum reached for P2, context switch -> Doctor 2 releases patient
+[t=75ms] Quantum reached for P4, context switch -> Doctor 4 releases patient
+[t=75ms] Doctor 2 starts treating P7 (remaining=59ms)
+[t=75ms] Doctor 4 starts treating P6 (remaining=62ms)
+[t=76ms] Patient P8 arrived (burst=33ms, priority=2)
+[t=90ms] Quantum reached for P5, context switch -> Doctor 3 releases patient
+[t=90ms] Doctor 3 starts treating P2 (remaining=85ms)
+[t=96ms] Quantum reached for P3, context switch -> Doctor 1 releases patient
+[t=96ms] Doctor 1 starts treating P4 (remaining=45ms)
+[t=100ms] Patient P9 arrived (burst=145ms, priority=4)
+[t=105ms] Quantum reached for P7, context switch -> Doctor 2 releases patient
+[t=105ms] Quantum reached for P6, context switch -> Doctor 4 releases patient
+[t=105ms] Doctor 2 starts treating P8 (remaining=33ms)
+[t=105ms] Doctor 4 starts treating P5 (remaining=119ms)
+[t=120ms] Quantum reached for P2, context switch -> Doctor 3 releases patient
+[t=120ms] Doctor 3 starts treating P3 (remaining=70ms)
+[t=126ms] Quantum reached for P4, context switch -> Doctor 1 releases patient
+[t=126ms] Doctor 1 starts treating P9 (remaining=145ms)
+[t=130ms] Patient P10 arrived (burst=112ms, priority=1)
+[t=134ms] Patient P11 arrived (burst=148ms, priority=4)
+[t=135ms] Quantum reached for P8, context switch -> Doctor 2 releases patient
+[t=135ms] Quantum reached for P5, context switch -> Doctor 4 releases patient
+[t=135ms] Doctor 2 starts treating P7 (remaining=29ms)
+[t=135ms] Doctor 4 starts treating P6 (remaining=32ms)
+[t=150ms] Quantum reached for P3, context switch -> Doctor 3 releases patient
+[t=150ms] Doctor 3 starts treating P2 (remaining=55ms)
+[t=156ms] Quantum reached for P9, context switch -> Doctor 1 releases patient
+[t=156ms] Doctor 1 starts treating P4 (remaining=15ms)
+[t=165ms] Doctor 2 completes treatment of P7
+[t=165ms] Quantum reached for P6, context switch -> Doctor 4 releases patient
+[t=165ms] Doctor 2 starts treating P10 (remaining=112ms)
+[t=165ms] Doctor 4 starts treating P11 (remaining=148ms)
+[t=172ms] Doctor 1 completes treatment of P4
+[t=172ms] Doctor 1 starts treating P8 (remaining=3ms)
+[t=176ms] Doctor 1 completes treatment of P8
+[t=176ms] Doctor 1 starts treating P5 (remaining=89ms)
+[t=180ms] Quantum reached for P2, context switch -> Doctor 3 releases patient
+[t=180ms] Doctor 3 starts treating P3 (remaining=40ms)
+[t=195ms] Quantum reached for P10, context switch -> Doctor 2 releases patient
+[t=195ms] Quantum reached for P11, context switch -> Doctor 4 releases patient
+[t=195ms] Doctor 2 starts treating P9 (remaining=115ms)
+[t=195ms] Doctor 4 starts treating P6 (remaining=2ms)
+[t=197ms] Patient P12 arrived (burst=59ms, priority=5)
+[t=198ms] Doctor 4 completes treatment of P6
+[t=198ms] Doctor 4 starts treating P2 (remaining=25ms)
+[t=206ms] Quantum reached for P5, context switch -> Doctor 1 releases patient
+[t=206ms] Doctor 1 starts treating P10 (remaining=82ms)
+[t=210ms] Quantum reached for P3, context switch -> Doctor 3 releases patient
+[t=210ms] Doctor 3 starts treating P11 (remaining=118ms)
+[t=224ms] Doctor 4 completes treatment of P2
+[t=224ms] Doctor 4 starts treating P12 (remaining=59ms)
+[t=225ms] Quantum reached for P9, context switch -> Doctor 2 releases patient
+[t=225ms] Doctor 2 starts treating P5 (remaining=59ms)
+[t=236ms] Quantum reached for P10, context switch -> Doctor 1 releases patient
+[t=236ms] Doctor 1 starts treating P3 (remaining=10ms)
+[t=240ms] Quantum reached for P11, context switch -> Doctor 3 releases patient
+[t=240ms] Doctor 3 starts treating P9 (remaining=85ms)
+[t=247ms] Doctor 1 completes treatment of P3
+[t=247ms] Doctor 1 starts treating P10 (remaining=52ms)
+[t=254ms] Quantum reached for P12, context switch -> Doctor 4 releases patient
+[t=254ms] Doctor 4 starts treating P11 (remaining=88ms)
+[t=255ms] Quantum reached for P5, context switch -> Doctor 2 releases patient
+[t=255ms] Doctor 2 starts treating P12 (remaining=29ms)
+[t=270ms] Quantum reached for P9, context switch -> Doctor 3 releases patient
+[t=270ms] Doctor 3 starts treating P5 (remaining=29ms)
+[t=277ms] Quantum reached for P10, context switch -> Doctor 1 releases patient
+[t=277ms] Doctor 1 starts treating P9 (remaining=55ms)
+[t=284ms] Quantum reached for P11, context switch -> Doctor 4 releases patient
+[t=284ms] Doctor 4 starts treating P10 (remaining=22ms)
+[t=285ms] Doctor 2 completes treatment of P12
+[t=285ms] Doctor 2 starts treating P11 (remaining=58ms)
+[t=300ms] Doctor 3 completes treatment of P5
+[t=307ms] Doctor 4 completes treatment of P10
+[t=307ms] Quantum reached for P9, context switch -> Doctor 1 releases patient
+[t=307ms] Doctor 3 starts treating P9 (remaining=25ms)
+[t=315ms] Quantum reached for P11, context switch -> Doctor 2 releases patient
+[t=315ms] Doctor 1 starts treating P11 (remaining=28ms)
+[t=333ms] Doctor 3 completes treatment of P9
+[t=344ms] Doctor 1 completes treatment of P11
+
